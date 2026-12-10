@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consulentitani — Consulenze Esports Italia</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --border: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .logo { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.5px; color: #fff; }
+    .logo span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: #fff; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 3rem 2rem; }
+    .hero { text-align: center; padding: 3.5rem 1rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+    h1 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 1.25rem; }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    section { margin-top: 4rem; }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+    }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.65rem; color: #fff; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .price-tag {
+      display: inline-block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #60a5fa;
+      background: rgba(59, 130, 246, 0.1);
+      padding: 0.3rem 0.75rem;
+      border-radius: 6px;
+    }
+    .legal-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .legal-box h3 { margin-bottom: 0.75rem; font-size: 1.15rem; }
+    .legal-box p { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.65rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 5rem;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer p { margin-bottom: 0.5rem; }
+    footer a { color: #93c5fd; text-decoration: none; margin: 0 0.6rem; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Consulenti<span>tani</span></div>
+    <nav>
+      <a href="#servizi">Servizi</a>
+      <a href="#rimborsi">Rimborsi</a>
+      <a href="#legale">Termini &amp; Privacy</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="badge">Esports &amp; Gaming Competitivo in Italia</div>
+      <h1>Consulenze strategiche e operative per gli esports italiani</h1>
+      <p>
+        Mi occupo principalmente di consulenze per gli esports italiani, con focus su titoli come
+        <strong>Brawl Stars</strong>, <strong>Fortnite</strong> e altri progetti legati al gaming competitivo.
+      </p>
+      <a href="mailto:Salvagninilore@proton.me?subject=Richiesta%20Consulenza%20Consulentitani" class="btn">
+        Richiedi una consulenza
+      </a>
+    </div>
+
+    <section id="servizi">
+      <h2>Servizi di Consulenza</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Consulenza Strategica &amp; Competitiva</h3>
+          <p>
+            Analisi, posizionamento e supporto operativo per giocatori, team, creator e realtà emergenti
+            su Brawl Stars, Fortnite e altri titoli competitivi in Italia.
+          </p>
+          <span class="price-tag">Su preventivo (da 30 €/sessione)</span>
+        </div>
+
+        <div class="card">
+          <h3>Gestione &amp; Sviluppo Progetti Esports</h3>
+          <p>
+            Affiancamento nella pianificazione di roster, tornei, community e attivazioni nel panorama
+            esports italiano.
+          </p>
+          <span class="price-tag">Su preventivo personalizzato</span>
+        </div>
+
+        <div class="card">
+          <h3>Sessioni Individuali 1-to-1</h3>
+          <p>
+            Incontri online mirati per risolvere criticità specifiche, impostare obiettivi e strutturare
+            la propria presenza nel settore gaming.
+          </p>
+          <span class="price-tag">Listino pacchetti in aggiornamento — Contattaci</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="rimborsi">
+      <h2>Politica di Rimborso e Recesso</h2>
+      <div class="legal-box">
+        <h3>Garanzia di Rimborso Totale</h3>
+        <p>
+          In conformità con il Codice del Consumo italiano (D.Lgs. 206/2005), il cliente ha diritto al
+          <strong>rimborso totale (100%)</strong> dell'importo versato per qualsiasi consulenza o servizio
+          prenotato e non ancora erogato, comunicando la disdetta via email a
+          <strong>Salvagninilore@proton.me</strong> prima dell'inizio della sessione.
+        </p>
+        <p>
+          Il rimborso viene elaborato sullo stesso metodo di pagamento utilizzato (incluso Stripe)
+          entro 5 giorni lavorativi dalla richiesta, senza alcuna penale.
+        </p>
+      </div>
+    </section>
+
+    <section id="legale">
+      <h2>Termini di Servizio e Privacy Policy</h2>
+      <div class="legal-box">
+        <h3>Termini e Condizioni di Servizio</h3>
+        <p>
+          I servizi offerti tramite il marchio <strong>Consulentitani</strong> consistono in consulenze
+          digitali erogate a distanza concordate direttamente con il cliente. I listini standard sono
+          attualmente in fase di aggiornamento; ogni incarico viene confermato tramite preventivo scritto
+          prima del pagamento.
+        </p>
+      </div>
+
+      <div class="legal-box">
+        <h3>Informativa sulla Privacy (GDPR - Reg. UE 2016/679)</h3>
+        <p>
+          <strong>Titolare del trattamento:</strong> Lorenzo Salvagnini — Padova (PD), Italia.
+          Email di contatto: <strong>Salvagninilore@proton.me</strong>.
+        </p>
+        <p>
+          I dati personali forniti volontariamente tramite contatto email o per l'esecuzione dei pagamenti
+          (gestiti in sicurezza tramite Stripe) sono trattati esclusivamente per erogare i servizi di
+          consulenza richiesti e adempiere agli obblighi fiscali e di legge. Non viene effettuata alcuna
+          profilazione pubblicitaria né cessione a terzi per finalità di marketing.
+        </p>
+      </div>
+    </section>
+
+    <section id="contatti">
+      <h2>Contatti</h2>
+      <div class="legal-box">
+        <p><strong>Brand:</strong> Consulentitani</p>
+        <p><strong>Titolare:</strong> Lorenzo Salvagnini</p>
+        <p><strong>Sede:</strong> Padova (PD), Italia</p>
+        <p><strong>Email:</strong> <a href="mailto:Salvagninilore@proton.me" style="color:#60a5fa;">Salvagninilore@proton.me</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Consulentitani</strong> di <strong>Lorenzo Salvagnini</strong> — Padova (PD), Italia</p>
+    <p>Contatti: Salvagninilore@proton.me</p>
+    <p>
+      <a href="#servizi">Servizi</a> ·
+      <a href="#rimborsi">Politica Rimborsi</a> ·
+      <a href="#legale">Termini e Privacy</a>
+    </p>
+    <p style="margin-top:0.75rem; font-size:0.8rem;">&copy; 2026 Consulentitani — Lorenzo Salvagnini. Tutti i diritti riservati.</p>
+  </footer>
+
+</body>
+</html>
